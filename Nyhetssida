@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nyhetssidan – TechTiden</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      display: grid;
+      grid-template-areas:
+        "navbar navbar"
+        "sidebar main"
+        "footer footer";
+      grid-template-columns: 250px 1fr;
+      grid-template-rows: auto 1fr auto;
+      height: 100vh;
+    }
+
+    nav {
+      grid-area: navbar;
+      background-color: #222;
+      color: white;
+      padding: 1em;
+    }
+    nav a {
+      color: white;
+      margin-right: 15px;
+      text-decoration: none;
+    }
+
+    aside {
+      grid-area: sidebar;
+      background-color: #f4f4f4;
+      padding: 1em;
+      border-right: 1px solid #ccc;
+    }
+
+    main {
+      grid-area: main;
+      padding: 1em;
+    }
+
+    footer {
+      grid-area: footer;
+      background-color: #222;
+      color: white;
+      text-align: center;
+      padding: 1em;
+    }
+
+    article {
+      margin-bottom: 2em;
+    }
+
+    h2 {
+      color: #333;
+    }
+
+    .socials a {
+      color: white;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#">Hem</a>
+    <a href="#">Nyheter</a>
+    <a href="#">Sport</a>
+    <a href="#">Kultur</a>
+    <a href="#">Kontakt</a>
+  </nav>
+
+  <aside>
+    <h3>Populära artiklar</h3>
+    <ul>
+      <li><a href="#">AI förändrar skolan – igen</a></li>
+      <li><a href="#">Elbilar dominerar marknaden 2025</a></li>
+      <li><a href="#">Nya spelkonsolen slår rekord</a></li>
+    </ul>
+  </aside>
+
+  <main>
+    <article>
+      <h2>Ny AI-lag i Sverige: “En milstolpe för teknikbranschen”</h2>
+      <p>Regeringen presenterade idag ett nytt lagförslag som ska reglera användningen av artificiell intelligens. Lagen väntas träda i kraft under 2026 och syftar till att öka transparensen kring automatiserade beslut.</p>
+    </article>
+
+    <article>
+      <h2>Elflygplan testas mellan Stockholm och Göteborg</h2>
+      <p>Det första kommersiella elflyget lyfte från Arlanda i morse. Flygplanet ska under hösten testas på flera inrikesrutter. Enligt företaget bakom projektet kan tekniken minska utsläppen med upp till 90%.</p>
+    </article>
+
+    <article>
+      <h2>Ny svensk spelstudio hyllas internationellt</h2>
+      <p>Den Göteborgsbaserade studion PixelFox har släppt sitt första spel, *Echoes of Tomorrow*, som redan har fått toppbetyg i internationell press.</p>
+    </article>
+  </main>
+
+  <footer>
+    <p>© 2025 TechTiden</p>
+    <div class="socials">
+      <a href="#">Facebook</a> |
+      <a href="#">Twitter</a> |
+      <a href="#">Instagram</a>
+    </div>
+  </footer>
+
+</body>
+</html>
